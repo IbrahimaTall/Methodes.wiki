@@ -1,7 +1,7 @@
 Welcome to the Methodes wiki!
 # Analyse multivariées
 Les méthodes abordées sont:
-analyse des composantes simples
-classification
-analyse discriminante
-analyse des composantes principales
+1. analyse des composantes simples
+1. classification
+1. analyse discriminante
+1. analyse des composantes principales
